@@ -84,3 +84,16 @@ Run the local test suite with:
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## License
+
+AI Shorts Factory is source-available under the
+[PolyForm Noncommercial License 1.0.0](LICENSE.md).
+
+- **Free** for personal, educational, research and other noncommercial use.
+- **Commercial use** — including running it for a monetized channel, offering
+  it as a service, or reselling it — requires a separate commercial license.
+  Open an issue or contact [@BugraKor95](https://github.com/BugraKor95) to ask.
+
+Copyright (c) 2026 Buğra Kör. Third-party dependencies remain under their own
+licenses.
